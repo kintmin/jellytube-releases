@@ -42,11 +42,7 @@ SideStore 소스: `https://github.com/kintmin/jellytube-releases/releases/latest
 
 그만 받으려면 같은 주소로 "해지" 라고 보내 주세요.
 
-## 함께 싣는 제3자 구성요소
+## 오픈소스 라이선스
 
-- 일본어 가사 읽는 법에 쓰는 형태소 사전은 IPADIC 에서 만들었습니다. 라이선스 전문 `ipadic-COPYING.txt` 를
-  `ipadic` 릴리스에 함께 싣습니다.
-- Android 의 가사 번역 엔진은 Mozilla 의 Firefox 번역 엔진([mozilla/translations](https://github.com/mozilla/translations),
-  MPL 2.0)의 `inference` 를 커밋 `69c16b73f5e907466799d79e14b8df2241479c41` 에서 받아 빌드한 것입니다. MPL 2.0 인
-  파일은 고치지 않았습니다. 번역 모델(MPL 2.0)은 Firefox 와 같은 Mozilla 서버에서 받습니다.
-- 노래방 음정 엔진은 [ONNX Runtime](https://github.com/microsoft/onnxruntime)(MIT)을 축소 빌드한 것입니다.
+앱에 들어간 오픈소스 구성요소와 그 라이선스는 [LICENSES.md](LICENSES.md) 에 있습니다. 앱의 설정(데스크톱은
+도움말 메뉴)에서도 열 수 있습니다. 가사 번역 모델은 Firefox 와 같은 Mozilla 서버에서 받습니다.
