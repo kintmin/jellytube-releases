@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ page.title | default: site.title }}</title>
+<style>
+  body { margin: 0; padding: 16px; font: 15px/1.6 -apple-system, system-ui, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  h1 { font-size: 1.4em; } h2 { font-size: 1.2em; margin-top: 2em; } h3 { font-size: 1em; }
+  a { color: #7c5cff; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  th, td { border-bottom: 1px solid #8884; padding: 6px 4px; text-align: left; vertical-align: top; }
+  code { font-size: 12px; }
+  pre { white-space: pre-wrap; font-size: 12px; padding: 12px; border-radius: 8px; background: #8881; }
+</style>
+</head>
+<body>
+{{ content }}
+</body>
+</html>
